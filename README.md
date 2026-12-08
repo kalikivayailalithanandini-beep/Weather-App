@@ -30,7 +30,9 @@ A Python-based Weather App that fetches live weather information for different c
 
    pip install -r requirements.txt
 
-2. Add your OpenWeather API key in weather.py.
+2. Set your OpenWeather API key in PowerShell:
+
+   $env:OPENWEATHER_API_KEY="YOUR_API_KEY"
 
 3. Run the application:
 
@@ -38,8 +40,11 @@ A Python-based Weather App that fetches live weather information for different c
 
 4. Enter a city name to view weather details.
 
+## Database
+Weather details are stored in the SQLite database named `weather.db`.
+
 ## Output
 Displays live weather reports and saves weather history in the SQLite database.
 
 ## Author
-Python Project – Weather Apps
+Python Project – Weather App
